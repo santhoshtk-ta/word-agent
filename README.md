@@ -7,14 +7,6 @@ one-file debug run up to the full ~30k-file Postgres backlog, via
 `--source`/`--file-id`/`--batch-size`. Everything else in this folder is a
 supporting module (see [File map](#file-map)).
 
-> This agent was merged from two previously-separate agents, `doc_agent/` and
-> `docx_agent.py`. The original `ClassificationDOC/` and `ClassificationDOCX/`
-> pipelines turned out to already be identical in every way that matters —
-> same `document_classifier.py` (byte-for-byte), same extraction logic, both
-> already accepting either extension — the split into two folders was purely
-> organizational, not a technical necessity. See
-> [Why DOC and DOCX were merged](#why-doc-and-docx-were-merged).
-
 ## Overview, in plain language
 
 Thousands of Word documents (`.doc` and `.docx`) sit on a shared drive, with a
@@ -195,35 +187,6 @@ file-processing-logs/
 
 ---
 
-## Why DOC and DOCX were merged
-
-This agent used to be two separate ones: `doc_agent/` (self-contained, this
-folder's ancestor) and `docx_agent.py` (an older single-file style that
-reached into `ClassificationDOCX/`). Comparing them directly showed:
-
-- `ClassificationDOC/document_classifier.py` and
-  `ClassificationDOCX/document_classifier.py` are **byte-for-byte identical**.
-- Both folders' extraction code already validates filenames against
-  `(".doc", ".docx")` — i.e. the original pipeline was already written to
-  accept either extension, in both folders, before this merge ever happened.
-- The only real differences were which Excel workbook each folder defaulted
-  to, and the local Excel report's filename — nothing about *how* a file gets
-  processed.
-
-Given that, keeping them as two separate agents would only have meant
-duplicate code with no real benefit. The one thing genuinely given up by
-merging: DOC and DOCX no longer have fully independent failure domains (one
-shared process/run/`batch_state.db` history) the way the original 3-agent
-design (doc/docx/pptx) intended. `extension` is still tracked per-attempt in
-`batch_state.db` specifically to preserve *some* of that separability for
-reporting/debugging purposes.
-
-PPTX remains its own separate agent (`agents/pptx_agent.py`) — it genuinely
-needs different extraction code (zip/XML parsing, not Word COM), so there's
-no equivalent case for merging it in.
-
----
-
 ## Configuration: `config.py`
 
 `--source`, `--source-table`, `--batch-size`, `--workers`,
@@ -297,40 +260,3 @@ python agents\word_agent\batch_driver.py --write
 python agents\word_agent\batch_driver.py --write --workers 8 --batch-size 1000 --cooldown-seconds 5
 python agents\word_agent\batch_driver.py --write --max-batches 2   # staged rollout: run 2 batches, inspect, then continue
 ```
-
----
-
-## Known simplifications
-
-- **No local Excel batch report.** The `DOC_classification_results.xlsx` /
-  `DOCX_classification_results.xlsx` writers (`BatchResults` in
-  `ClassificationDOC/process_docx.py` / `ClassificationDOCX/process_docx.py`)
-  were intentionally not reproduced here. Results are still fully captured
-  per-file as JSON, now in Blob Storage (`<extension>/results/<file_id>_result.json`).
-- **No LangGraph checkpointer on the per-file inner graph.** It's invoked
-  synchronously per file, so there's nothing to resume mid-file; a crash
-  simply loses that one file's in-flight attempt (Postgres `processing_status`
-  and `batch_state.db`'s attempt history still prevent redoing
-  already-committed/over-attempted files on the next run).
-- **The write path skips the extra post-commit read-back verification** that a
-  more defensive handler could perform (re-selecting the row after `UPDATE` to
-  confirm the committed values match). `datahub_writer.update_record()`'s own
-  `UPDATE ... RETURNING` + transaction guarantees are still in effect; only the
-  *additional* defensive re-read is skipped, to keep `worker.py` lean.
-- **Rate-limit handling is a single pause-and-retry**, not adaptive backoff.
-  If many files get rate-limited at once (likely, since 8 workers can hit the
-  API together), each one independently pauses 16 seconds and retries once;
-  there's no shared circuit breaker across workers, and a rate-limited failure
-  still counts toward that file's `--max-attempts` budget if the one retry
-  also fails.
-- **No per-file timing/token metrics log.** `classifier.classify()` already
-  computes `classification_seconds` and token usage, and that data already
-  rides along inside each `<file>_extracted.json` blob (under
-  `"classification"`) - but nothing aggregates it across files into one
-  queryable place, and total per-file `elapsed_seconds` (computed in
-  `worker.process_one_file_task`) is currently discarded by `batch_driver.py`
-  rather than recorded anywhere.
-- **A Blob Storage upload failure fails the whole file for that attempt**,
-  same as any other extraction/classification error - there's no separate
-  retry specifically for transient Blob Storage/network issues (distinct from
-  the Azure OpenAI rate-limit retry above).
