@@ -1,0 +1,214 @@
+{
+"Asset Strategies": {
+    "keywords": [
+      "asset strategies",
+      "_AS_",
+      "-AS-",
+      "reliability strategies",
+      "maintenance plans",
+      "lifecycle management",
+      "asset performance",
+      "operational goals",
+      "asset optimization"
+    ]
+  },
+  "Bill of Materials": {
+    "keywords": [
+      "bill of materials",
+      "_BM_",
+      "-BM-",
+      "BOM",
+      "raw materials",
+      "components",
+      "spare parts",
+      "parts list",
+      "manufacturing",
+      "repair materials",
+      "instructions"
+    ]
+  },
+  "Calculations": {
+    "keywords": [
+      "calculations",
+      "_CL_",
+      "-CL-",
+      "engineering calculations",
+      "software outputs",
+      "engineering assumptions",
+      "engineering considerations",
+      "analysis results",
+      "design calculations"
+    ]
+  },
+  "Certificates": {
+    "keywords": [
+      "certificates",
+      "_CE_",
+      "-CE-",
+      "equipment certificates",
+      "handover certificates",
+      "commercial certificates",
+      "compliance certificates",
+      "certification documents"
+    ]
+  },
+  "Equipment Data - Data Sheets": {
+    "keywords": [
+      "equipment data/data sheets",
+      "_ED_",
+      "-ED-",
+      "equipment data sheets",
+      "datasheets",
+      "technical specifications",
+      "vendor documentation",
+      "nameplates",
+      "asset hierarchy details",
+      "technical information letters",
+      "TIL",
+      "OEM documentation"
+    ]
+  },
+  "Lists": {
+    "keywords": [
+      "lists",
+      "_LS_",
+      "-LS-",
+      "cable lists",
+      "line lists",
+      "equipment lists",
+      "valve lists",
+      "tie point lists",
+      "parts lists",
+      "spare parts lists",
+      "drawing index lists",
+      "cable schedules",
+      "termination sheets",
+      "cable tray codes",
+      "PM task lists",
+      "checklists"
+    ]
+  },
+  "Operating and Maintenance Manuals": {
+    "keywords": [
+      "operating and maintenance manuals",
+      "_OM_",
+      "-OM-",
+      "operation manuals",
+      "maintenance manuals",
+      "service manuals",
+      "alarm definition handbooks",
+      "instructional videos",
+      "maintenance procedures",
+      "operating guides"
+    ]
+  },
+  "Plans": {
+    "keywords": [
+      "plans",
+      "_PL_",
+      "-PL-",
+      "commissioning plans",
+      "project plans",
+      "execution plans",
+      "lifecycle plans"
+    ]
+  },
+  "Procedures": {
+    "keywords": [
+      "procedures",
+      "_PR_",
+      "-PR-",
+      "processes",
+      "dismantling",
+      "lifting",
+      "crane operations",
+      "critical task analysis",
+      "CTA",
+      "maintenance procedures",
+      "operating procedures"
+    ]
+  },
+  "Specifications": {
+    "keywords": [
+      "specifications",
+      "_SP_",
+      "-SP-",
+      "functional specifications",
+      "performance specifications",
+      "performance requirements",
+      "system specifications",
+      "lifecycle design documents",
+      "engineering design documents"
+    ]
+  },
+  "Templates": {
+    "keywords": [
+      "templates",
+      "_TM_",
+      "-TM-",
+      "asset information templates",
+      "cable number lists",
+      "line lists",
+      "equipment details templates",
+      "submission templates"
+    ]
+  },
+  "Work Scope and Design Basis Memorandums": {
+    "keywords": [
+      "work scope and design basis memorandums",
+      "_WS_",
+      "-WS-",
+      "scope of work",
+      "construction work packages",
+      "CWP",
+      "design basis memorandums",
+      "DBM",
+      "technical memos",
+      "project scope",
+      "technical requirements"
+    ]
+  },
+  "Reports": {
+    "keywords": [
+      "reports",
+      "_RP_",
+      "-RP-",
+      "acceptance test reports",
+      "commissioning reports",
+      "completion engineering reports",
+      "control narratives",
+      "FEA analysis",
+      "investigation reports",
+      "root cause failure analysis",
+      "risk engineering",
+      "engineering models",
+      "environmental impact assessments",
+      "environmental monitoring reports",
+      "feasibility studies",
+      "foundation inspection reports",
+      "geotechnical reports",
+      "grounding reports",
+      "inspection reports",
+      "incident reports",
+      "lube analysis reports",
+      "material testing reports",
+      "MET tower reports",
+      "performance test reports",
+      "availability reports",
+      "power curve reports",
+      "acoustic noise reports",
+      "retrofit reports",
+      "site acceptance reports",
+      "SCADA reports",
+      "short circuit studies",
+      "arc flash studies",
+      "load flow studies",
+      "equipment duty studies",
+      "protective device coordination studies",
+      "validation reports",
+      "vendor service reports",
+      "warranty reports",
+      "WECC test reports"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Asset Strategies",
+    "Record Code": "AS",
+    "DESCRIPTIONS": "Documentation outlining approaches for managing and maintaining assets across various fuel types. This may include reliability strategies, maintenance plans, or lifecycle management approaches developed to optimize asset performance and support operational goals."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Bill of Materials (BOMs)",
+    "Record Code": "BM",
+    "DESCRIPTIONS": "A Bill of Materials (BOM) is a comprehensive list of raw materials, components, and instructions needed to construct, manufacture, or repair a product or service. It applies to any engineering discipline and can be presented in various formats, including PDF, Excel, or others."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Calculations",
+    "Record Code": "CL",
+    "DESCRIPTIONS": "This considers any documents related to calculations or outputs from engineering software, detailing the engineering assumptions and considerations. These documents are primarily for record-keeping and future reference and typically do not require revision unless there are changes to the system or design."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Certificates",
+    "Record Code": "CE",
+    "DESCRIPTIONS": "Any equipment-related certificates, including handover and commercial certificates. These may be provided as PDFs, included within drawings, or submitted as photos. All such documents are classified as technical documents and categorized as certificates."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Equipment Data/ Data Sheets",
+    "Record Code": "ED",
+    "DESCRIPTIONS": "Vendor-supplied technical specifications and documentation for equipment or components, including equipment data sheets, nameplates, and asset hierarchy details. These may be provided in various formats (e.g., text, images, or photos). This category also includes Technical Information Letters (TILs), which are equipment-specific documents issued by OEMs or similar vendors to communicate important technical updates or specifications."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Lists",
+    "Record Code": "LS",
+    "DESCRIPTIONS": "Consists of any lists; Cable Lists, Line Lists, Equipment Lists, Valve Lists, Tie Point Lists, Parts Lists, Spare Parts Lists, and Drawing Index Lists. Also includes; Cable Sheets/Schedules, Cable Termination Sheets/Schedules, Cable Tray Codes, and Maintenance/Operation PM Task Lists or Checklists. Formats may vary."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Operating and Maintenance Manuals",
+    "Record Code": "OM",
+    "DESCRIPTIONS": "This considers Operation Manuals, Maintenance or Service Manuals, and Alarm Definition Handbooks. This category also covers related resources—such as videos, images, or other multimedia content—that support or supplement the information in the manuals, such as instructional videos demonstrating asset operation or maintenance procedures."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Plans",
+    "Record Code": "PL",
+    "DESCRIPTIONS": "This record type considers commissioning plans and any other relevant plans received throughout the asset's lifecycle."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Procedures",
+    "Record Code": "PR",
+    "DESCRIPTIONS": "This record type includes procedures and processes related to operational and maintenance activities—such as dismantling, lifting, crane operations, and completed Critical Task Analyses (CTAs). Procedures and processes managed within TransAlta’s J5 system are excluded."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Reports",
+    "Record Code": "RP",
+    "DESCRIPTIONS": "This record type includes any technical reports, studies, or assessments received throughout the asset's lifecycle, including during the design and engineering phases, such as (but not limited to):\n- Acceptance Test Reports (Electrical, Tower, Nacelle)\n- Commissioning Test Reports (Vibration Levels, Trip Functions, Yaw & Metering System, Protective Relays)\n- Completion Engineering Reports\n- Control Narratives\n- Engineering Studies including FEA Analysis, Investigation Reports, Root Cause Failure Analysis, Risk Engineering, etc.\n- Engineering Models\n- Environmental Impact Assessments (EIAs) & Environmental Monitoring Reports\n- Feasibility Studies & Reports\n- Foundation Inspection Requirements & Reports\n- Geotechnical Reports, Grounding Reports\n- Inspection & Incident Reports\n- Lube Analysis Reports\n- Material Testing Reports\n- MET Tower Reports\n- Performance Test Reports (Availability, Power Cruves, Electrical System Power Loss, Acoustic Noise)\n- Post-Construction Base Bolt Re-Tensioning Requirement Reports\n- Retrofit Reports\n- Site Acceptance Report or Checklist (WTG, Foundation, Collector System, Substation, SCADA)\n- Study Reports for Short Circuit, Arc Flash, Load Flow, Equipment Duty, Protective Device Coordination, Wind Turbine, Substation Grounding Grid, etc.\n- Test Results/Reports\n- Technical Memorandums (Memos that are technically focused and summarize technical topics or decisions. Note that Memos tied to project scope should be categorized under the \"WS\" record code)\n- Validation Reports\n- Vendor Service Reports\n- Warranty Information/Reports\n- WECC Test Reports\n- Etc."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Specifications",
+    "Record Code": "SP",
+    "DESCRIPTIONS": "These may be called Functional and Performance Specifications, Performance Requirements, System Specifications, or Lifecycle Design/Engineering Design Documents. They outline what the system must do and how it should perform, forming the basis for design, construction, certification, and future upgrades. The document is project scope–agnostic — it's system specific — and must be revised when there are changes to system or facility performance."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Templates",
+    "Record Code": "TM",
+    "DESCRIPTIONS": "This category includes TransAlta-owned templates, managed by the Asset Information team, to assist external service providers such as vendors, manufacturers, or EPCs in submitting information in the required formats. This also covers asset information templates used by other groups, such as cable number lists, line lists, equipment details, and similar documents."
+  },
+  {
+    "Record Category": "Asset Technical Documentation",
+    "Record Type": "Work Scope and Design Basis Memorandums",
+    "Record Code": "WS",
+    "DESCRIPTIONS": "This includes project-specific documentation such as Scope of Work, Construction Work Packages (CWPs), Design Basis Memorandums, Technical Memos, and other related materials. These documents typically define the technical requirements and work scope for a specific project, rather than the asset or site itself."
+  }
+]

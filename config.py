@@ -1,0 +1,8 @@
+
+SOURCE = "postgres"
+SOURCE_TABLE = "vision_quest.temp_1k_analysis"
+BATCH_SIZE = 1000
+WORKERS = 8
+COOLDOWN_SECONDS = 5.0
+MAX_ATTEMPTS = 3
+MAX_BATCHES = None

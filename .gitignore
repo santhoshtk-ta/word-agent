@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Local secrets - never commit real Azure OpenAI/Postgres/Blob Storage credentials
+.env
+
+# Runtime-generated, not source
+batch_state.db
+WORD_Output_batch_*/
+doc_processing.log
+docx_processing.log
